@@ -39,6 +39,6 @@ save. This keeps details like the stipend in one place, `jobs.json`. Everyone
 using the same server shares one list. The next step would be to give each
 student a separate list.
 
-**Tool use.** OpenAI Codex wrote the saved jobs API, file storage, page changes,
-new tests and this README update. It reused the starter's job lookup and
-search functions and kept the original jobs and tests unchanged.
+## AI Assistance
+
+I used OpenAI Codex to help implement the saved jobs API, JSON storage, frontend functionality, tests and documentation. After reviewing the initial implementation, I requested a simpler interface that preserved the original design and removed unnecessary styling and additional visual elements. I also used Codex to understand the implementation and learn how the different parts work together.
